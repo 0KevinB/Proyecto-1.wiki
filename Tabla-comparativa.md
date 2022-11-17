@@ -1,3 +1,3 @@
 Mini Proyecto 1
 
-![image](https://user-images.githubusercontent.com/92813801/202272104-e28d3086-8494-40ed-98fb-aa79e26046cd.png)
+![image](https://user-images.githubusercontent.com/92813801/202346716-1dd6654c-1a37-4fc9-a3ef-1b50d55b0c7e.png)
